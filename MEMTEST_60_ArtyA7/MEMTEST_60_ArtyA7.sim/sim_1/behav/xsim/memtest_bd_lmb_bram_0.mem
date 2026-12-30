@@ -1,0 +1,16 @@
+// Mem file initialization records.
+//
+// SW Build 5239630 on Fri Nov 08 22:35:27 MST 2024
+// Vivado v2024.2 (64-bit)
+// Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+// Created on Monday December 14, 2026 - 03:37:16 pm, from:
+//
+//     Map file     - d:\FPGA_MEMTEST_60\MEMTEST_60_ArtyA7\MEMTEST_60_ArtyA7.gen\sources_1\bd\memtest_bd\memtest_bd.bmm
+//     Data file(s) - d:/FPGA_MEMTEST_60/MEMTEST_60_ArtyA7/MEMTEST_60_ArtyA7.gen/sources_1/bd/memtest_bd/ip/memtest_bd_microblaze_0_0/data/mb_bootloop_le.elf
+//
+// Address space 'memtest_bd_microblaze_0.memtest_bd_microblaze_0_local_memory_lmb_bram_64K_1_ADDR_SPACE', bit lane [31:0].
+//
+// Bus width = 32 bits, number of bus blocks = 1.
+
+@00000000
+    B8000000

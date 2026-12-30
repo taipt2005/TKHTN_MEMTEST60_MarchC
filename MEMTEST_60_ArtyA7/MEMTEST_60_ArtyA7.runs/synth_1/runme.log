@@ -1,0 +1,328 @@
+
+*** Running vivado
+    with args -log memtest_bd_wrapper.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source memtest_bd_wrapper.tcl
+
+
+
+****** Vivado v2024.2 (64-bit)
+  **** SW Build 5239630 on Fri Nov 08 22:35:27 MST 2024
+  **** IP Build 5239520 on Sun Nov 10 16:12:51 MST 2024
+  **** SharedData Build 5239561 on Fri Nov 08 14:39:27 MST 2024
+  **** Start of session at: Mon Dec 14 16:02:56 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source memtest_bd_wrapper.tcl -notrace
+create_project: Time (s): cpu = 00:00:09 ; elapsed = 00:00:10 . Memory (MB): peak = 394.238 ; gain = 97.820
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1700] Loaded user IP repository 'd:/FPGA_MEMTEST_60/ip_repo'.
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'D:/Vivado/Vivado/2024.2/data/ip'.
+INFO: [Project 1-5578] Found utility IPs instantiated in block design D:/FPGA_MEMTEST_60/MEMTEST_60_ArtyA7/MEMTEST_60_ArtyA7.srcs/sources_1/bd/memtest_bd/memtest_bd.bd which have equivalent inline hdl with improved performance and reduced diskspace.
+It is recommended to migrate these utility IPs to inline hdl  using the command upgrade_project -migrate_to_inline_hdl.  The utility IPs may be deprecated in future releases.
+More information on inline hdl is available in UG994. 
+add_files: Time (s): cpu = 00:00:08 ; elapsed = 00:00:09 . Memory (MB): peak = 451.000 ; gain = 54.777
+Command: read_checkpoint -auto_incremental -incremental D:/FPGA_MEMTEST_60/MEMTEST_60_ArtyA7/MEMTEST_60_ArtyA7.srcs/utils_1/imports/synth_1/memtest_bd_wrapper.dcp
+INFO: [Vivado 12-5825] Read reference checkpoint from D:/FPGA_MEMTEST_60/MEMTEST_60_ArtyA7/MEMTEST_60_ArtyA7.srcs/utils_1/imports/synth_1/memtest_bd_wrapper.dcp for incremental synthesis
+INFO: [Vivado 12-7989] Please ensure there are no constraint changes
+Command: synth_design -top memtest_bd_wrapper -part xc7a35ticsg324-1L
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7a35ti'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7a35ti'
+INFO: [Device 21-403] Loading part xc7a35ticsg324-1L
+INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
+INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 25296
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:16 ; elapsed = 00:00:17 . Memory (MB): peak = 1113.895 ; gain = 468.762
+---------------------------------------------------------------------------------
+INFO: [Synth 8-638] synthesizing module 'memtest_bd_wrapper' [D:/FPGA_MEMTEST_60/MEMTEST_60_ArtyA7/MEMTEST_60_ArtyA7.srcs/sources_1/imports/hdl/memtest_bd_wrapper.vhd:24]
+INFO: [Synth 8-3491] module 'memtest_bd' declared at 'd:/FPGA_MEMTEST_60/MEMTEST_60_ArtyA7/MEMTEST_60_ArtyA7.gen/sources_1/bd/memtest_bd/synth/memtest_bd.vhd:531' bound to instance 'memtest_bd_i' of component 'memtest_bd' [D:/FPGA_MEMTEST_60/MEMTEST_60_ArtyA7/MEMTEST_60_ArtyA7.srcs/sources_1/imports/hdl/memtest_bd_wrapper.vhd:34]
+INFO: [Synth 8-638] synthesizing module 'memtest_bd' [d:/FPGA_MEMTEST_60/MEMTEST_60_ArtyA7/MEMTEST_60_ArtyA7.gen/sources_1/bd/memtest_bd/synth/memtest_bd.vhd:544]
+INFO: [Synth 8-3491] module 'memtest_bd_axi_smc_0' declared at 'D:/FPGA_MEMTEST_60/MEMTEST_60_ArtyA7/MEMTEST_60_ArtyA7.runs/synth_1/.Xil/Vivado-27548-LOQ2023/realtime/memtest_bd_axi_smc_0_stub.vhdl:6' bound to instance 'axi_smc' of component 'memtest_bd_axi_smc_0' [d:/FPGA_MEMTEST_60/MEMTEST_60_ArtyA7/MEMTEST_60_ArtyA7.gen/sources_1/bd/memtest_bd/synth/memtest_bd.vhd:892]
+INFO: [Synth 8-638] synthesizing module 'memtest_bd_axi_smc_0' [D:/FPGA_MEMTEST_60/MEMTEST_60_ArtyA7/MEMTEST_60_ArtyA7.runs/synth_1/.Xil/Vivado-27548-LOQ2023/realtime/memtest_bd_axi_smc_0_stub.vhdl:77]
+INFO: [Synth 8-3491] module 'memtest_bd_axi_uartlite_0_0' declared at 'D:/FPGA_MEMTEST_60/MEMTEST_60_ArtyA7/MEMTEST_60_ArtyA7.runs/synth_1/.Xil/Vivado-27548-LOQ2023/realtime/memtest_bd_axi_uartlite_0_0_stub.vhdl:6' bound to instance 'axi_uartlite_0' of component 'memtest_bd_axi_uartlite_0_0' [d:/FPGA_MEMTEST_60/MEMTEST_60_ArtyA7/MEMTEST_60_ArtyA7.gen/sources_1/bd/memtest_bd/synth/memtest_bd.vhd:954]
+INFO: [Synth 8-638] synthesizing module 'memtest_bd_axi_uartlite_0_0' [D:/FPGA_MEMTEST_60/MEMTEST_60_ArtyA7/MEMTEST_60_ArtyA7.runs/synth_1/.Xil/Vivado-27548-LOQ2023/realtime/memtest_bd_axi_uartlite_0_0_stub.vhdl:40]
+INFO: [Synth 8-3491] module 'memtest_bd_clk_wiz_1_0' declared at 'D:/FPGA_MEMTEST_60/MEMTEST_60_ArtyA7/MEMTEST_60_ArtyA7.runs/synth_1/.Xil/Vivado-27548-LOQ2023/realtime/memtest_bd_clk_wiz_1_0_stub.vhdl:6' bound to instance 'clk_wiz_1' of component 'memtest_bd_clk_wiz_1_0' [d:/FPGA_MEMTEST_60/MEMTEST_60_ArtyA7/MEMTEST_60_ArtyA7.gen/sources_1/bd/memtest_bd/synth/memtest_bd.vhd:979]
+INFO: [Synth 8-638] synthesizing module 'memtest_bd_clk_wiz_1_0' [D:/FPGA_MEMTEST_60/MEMTEST_60_ArtyA7/MEMTEST_60_ArtyA7.runs/synth_1/.Xil/Vivado-27548-LOQ2023/realtime/memtest_bd_clk_wiz_1_0_stub.vhdl:18]
+INFO: [Synth 8-3491] module 'memtest_bd_mdm_1_0' declared at 'D:/FPGA_MEMTEST_60/MEMTEST_60_ArtyA7/MEMTEST_60_ArtyA7.runs/synth_1/.Xil/Vivado-27548-LOQ2023/realtime/memtest_bd_mdm_1_0_stub.vhdl:6' bound to instance 'mdm_1' of component 'memtest_bd_mdm_1_0' [d:/FPGA_MEMTEST_60/MEMTEST_60_ArtyA7/MEMTEST_60_ArtyA7.gen/sources_1/bd/memtest_bd/synth/memtest_bd.vhd:986]
+INFO: [Synth 8-638] synthesizing module 'memtest_bd_mdm_1_0' [D:/FPGA_MEMTEST_60/MEMTEST_60_ArtyA7/MEMTEST_60_ArtyA7.runs/synth_1/.Xil/Vivado-27548-LOQ2023/realtime/memtest_bd_mdm_1_0_stub.vhdl:28]
+INFO: [Synth 8-3491] module 'memtest_bd_memtest_axi_slave_0_0' declared at 'D:/FPGA_MEMTEST_60/MEMTEST_60_ArtyA7/MEMTEST_60_ArtyA7.runs/synth_1/.Xil/Vivado-27548-LOQ2023/realtime/memtest_bd_memtest_axi_slave_0_0_stub.vhdl:6' bound to instance 'memtest_axi_slave_0' of component 'memtest_bd_memtest_axi_slave_0_0' [d:/FPGA_MEMTEST_60/MEMTEST_60_ArtyA7/MEMTEST_60_ArtyA7.gen/sources_1/bd/memtest_bd/synth/memtest_bd.vhd:999]
+INFO: [Synth 8-638] synthesizing module 'memtest_bd_memtest_axi_slave_0_0' [D:/FPGA_MEMTEST_60/MEMTEST_60_ArtyA7/MEMTEST_60_ArtyA7.runs/synth_1/.Xil/Vivado-27548-LOQ2023/realtime/memtest_bd_memtest_axi_slave_0_0_stub.vhdl:45]
+INFO: [Synth 8-3491] module 'memtest_bd_memtest_bram_0_0' declared at 'D:/FPGA_MEMTEST_60/MEMTEST_60_ArtyA7/MEMTEST_60_ArtyA7.runs/synth_1/.Xil/Vivado-27548-LOQ2023/realtime/memtest_bd_memtest_bram_0_0_stub.vhdl:6' bound to instance 'memtest_bram_0' of component 'memtest_bd_memtest_bram_0_0' [d:/FPGA_MEMTEST_60/MEMTEST_60_ArtyA7/MEMTEST_60_ArtyA7.gen/sources_1/bd/memtest_bd/synth/memtest_bd.vhd:1029]
+INFO: [Synth 8-638] synthesizing module 'memtest_bd_memtest_bram_0_0' [D:/FPGA_MEMTEST_60/MEMTEST_60_ArtyA7/MEMTEST_60_ArtyA7.runs/synth_1/.Xil/Vivado-27548-LOQ2023/realtime/memtest_bd_memtest_bram_0_0_stub.vhdl:26]
+INFO: [Synth 8-3491] module 'memtest_bd_microblaze_0_0' declared at 'D:/FPGA_MEMTEST_60/MEMTEST_60_ArtyA7/MEMTEST_60_ArtyA7.runs/synth_1/.Xil/Vivado-27548-LOQ2023/realtime/memtest_bd_microblaze_0_0_stub.vhdl:6' bound to instance 'microblaze_0' of component 'memtest_bd_microblaze_0_0' [d:/FPGA_MEMTEST_60/MEMTEST_60_ArtyA7/MEMTEST_60_ArtyA7.gen/sources_1/bd/memtest_bd/synth/memtest_bd.vhd:1040]
+INFO: [Synth 8-638] synthesizing module 'memtest_bd_microblaze_0_0' [D:/FPGA_MEMTEST_60/MEMTEST_60_ArtyA7/MEMTEST_60_ArtyA7.runs/synth_1/.Xil/Vivado-27548-LOQ2023/realtime/memtest_bd_microblaze_0_0_stub.vhdl:70]
+INFO: [Synth 8-638] synthesizing module 'microblaze_0_local_memory_imp_8ASK56' [d:/FPGA_MEMTEST_60/MEMTEST_60_ArtyA7/MEMTEST_60_ArtyA7.gen/sources_1/bd/memtest_bd/synth/memtest_bd.vhd:41]
+INFO: [Synth 8-3491] module 'memtest_bd_dlmb_bram_if_cntlr_0' declared at 'D:/FPGA_MEMTEST_60/MEMTEST_60_ArtyA7/MEMTEST_60_ArtyA7.runs/synth_1/.Xil/Vivado-27548-LOQ2023/realtime/memtest_bd_dlmb_bram_if_cntlr_0_stub.vhdl:6' bound to instance 'dlmb_bram_if_cntlr' of component 'memtest_bd_dlmb_bram_if_cntlr_0' [d:/FPGA_MEMTEST_60/MEMTEST_60_ArtyA7/MEMTEST_60_ArtyA7.gen/sources_1/bd/memtest_bd/synth/memtest_bd.vhd:213]
+INFO: [Synth 8-638] synthesizing module 'memtest_bd_dlmb_bram_if_cntlr_0' [D:/FPGA_MEMTEST_60/MEMTEST_60_ArtyA7/MEMTEST_60_ArtyA7.runs/synth_1/.Xil/Vivado-27548-LOQ2023/realtime/memtest_bd_dlmb_bram_if_cntlr_0_stub.vhdl:38]
+INFO: [Synth 8-3491] module 'memtest_bd_dlmb_v10_0' declared at 'D:/FPGA_MEMTEST_60/MEMTEST_60_ArtyA7/MEMTEST_60_ArtyA7.runs/synth_1/.Xil/Vivado-27548-LOQ2023/realtime/memtest_bd_dlmb_v10_0_stub.vhdl:6' bound to instance 'dlmb_v10' of component 'memtest_bd_dlmb_v10_0' [d:/FPGA_MEMTEST_60/MEMTEST_60_ArtyA7/MEMTEST_60_ArtyA7.gen/sources_1/bd/memtest_bd/synth/memtest_bd.vhd:267]
+INFO: [Synth 8-638] synthesizing module 'memtest_bd_dlmb_v10_0' [D:/FPGA_MEMTEST_60/MEMTEST_60_ArtyA7/MEMTEST_60_ArtyA7.runs/synth_1/.Xil/Vivado-27548-LOQ2023/realtime/memtest_bd_dlmb_v10_0_stub.vhdl:43]
+INFO: [Synth 8-3491] module 'memtest_bd_ilmb_bram_if_cntlr_0' declared at 'D:/FPGA_MEMTEST_60/MEMTEST_60_ArtyA7/MEMTEST_60_ArtyA7.runs/synth_1/.Xil/Vivado-27548-LOQ2023/realtime/memtest_bd_ilmb_bram_if_cntlr_0_stub.vhdl:6' bound to instance 'ilmb_bram_if_cntlr' of component 'memtest_bd_ilmb_bram_if_cntlr_0' [d:/FPGA_MEMTEST_60/MEMTEST_60_ArtyA7/MEMTEST_60_ArtyA7.gen/sources_1/bd/memtest_bd/synth/memtest_bd.vhd:295]
+INFO: [Synth 8-638] synthesizing module 'memtest_bd_ilmb_bram_if_cntlr_0' [D:/FPGA_MEMTEST_60/MEMTEST_60_ArtyA7/MEMTEST_60_ArtyA7.runs/synth_1/.Xil/Vivado-27548-LOQ2023/realtime/memtest_bd_ilmb_bram_if_cntlr_0_stub.vhdl:38]
+INFO: [Synth 8-3491] module 'memtest_bd_ilmb_v10_0' declared at 'D:/FPGA_MEMTEST_60/MEMTEST_60_ArtyA7/MEMTEST_60_ArtyA7.runs/synth_1/.Xil/Vivado-27548-LOQ2023/realtime/memtest_bd_ilmb_v10_0_stub.vhdl:6' bound to instance 'ilmb_v10' of component 'memtest_bd_ilmb_v10_0' [d:/FPGA_MEMTEST_60/MEMTEST_60_ArtyA7/MEMTEST_60_ArtyA7.gen/sources_1/bd/memtest_bd/synth/memtest_bd.vhd:349]
+INFO: [Synth 8-638] synthesizing module 'memtest_bd_ilmb_v10_0' [D:/FPGA_MEMTEST_60/MEMTEST_60_ArtyA7/MEMTEST_60_ArtyA7.runs/synth_1/.Xil/Vivado-27548-LOQ2023/realtime/memtest_bd_ilmb_v10_0_stub.vhdl:43]
+INFO: [Synth 8-3491] module 'memtest_bd_lmb_bram_0' declared at 'D:/FPGA_MEMTEST_60/MEMTEST_60_ArtyA7/MEMTEST_60_ArtyA7.runs/synth_1/.Xil/Vivado-27548-LOQ2023/realtime/memtest_bd_lmb_bram_0_stub.vhdl:6' bound to instance 'lmb_bram' of component 'memtest_bd_lmb_bram_0' [d:/FPGA_MEMTEST_60/MEMTEST_60_ArtyA7/MEMTEST_60_ArtyA7.gen/sources_1/bd/memtest_bd/synth/memtest_bd.vhd:377]
+INFO: [Synth 8-638] synthesizing module 'memtest_bd_lmb_bram_0' [D:/FPGA_MEMTEST_60/MEMTEST_60_ArtyA7/MEMTEST_60_ArtyA7.runs/synth_1/.Xil/Vivado-27548-LOQ2023/realtime/memtest_bd_lmb_bram_0_stub.vhdl:34]
+INFO: [Synth 8-256] done synthesizing module 'microblaze_0_local_memory_imp_8ASK56' (0#1) [d:/FPGA_MEMTEST_60/MEMTEST_60_ArtyA7/MEMTEST_60_ArtyA7.gen/sources_1/bd/memtest_bd/synth/memtest_bd.vhd:41]
+INFO: [Synth 8-3491] module 'memtest_bd_reset_const1_0' declared at 'd:/FPGA_MEMTEST_60/MEMTEST_60_ArtyA7/MEMTEST_60_ArtyA7.gen/sources_1/bd/memtest_bd/ip/memtest_bd_reset_const1_0/synth/memtest_bd_reset_const1_0.v:53' bound to instance 'reset_const1' of component 'memtest_bd_reset_const1_0' [d:/FPGA_MEMTEST_60/MEMTEST_60_ArtyA7/MEMTEST_60_ArtyA7.gen/sources_1/bd/memtest_bd/synth/memtest_bd.vhd:1119]
+INFO: [Synth 8-6157] synthesizing module 'memtest_bd_reset_const1_0' [d:/FPGA_MEMTEST_60/MEMTEST_60_ArtyA7/MEMTEST_60_ArtyA7.gen/sources_1/bd/memtest_bd/ip/memtest_bd_reset_const1_0/synth/memtest_bd_reset_const1_0.v:53]
+INFO: [Synth 8-6157] synthesizing module 'xlconstant_v1_1_9_xlconstant' [d:/FPGA_MEMTEST_60/MEMTEST_60_ArtyA7/MEMTEST_60_ArtyA7.gen/sources_1/bd/memtest_bd/ipshared/e2d2/hdl/xlconstant_v1_1_vl_rfs.v:68]
+INFO: [Synth 8-6155] done synthesizing module 'xlconstant_v1_1_9_xlconstant' (0#1) [d:/FPGA_MEMTEST_60/MEMTEST_60_ArtyA7/MEMTEST_60_ArtyA7.gen/sources_1/bd/memtest_bd/ipshared/e2d2/hdl/xlconstant_v1_1_vl_rfs.v:68]
+INFO: [Synth 8-6155] done synthesizing module 'memtest_bd_reset_const1_0' (0#1) [d:/FPGA_MEMTEST_60/MEMTEST_60_ArtyA7/MEMTEST_60_ArtyA7.gen/sources_1/bd/memtest_bd/ip/memtest_bd_reset_const1_0/synth/memtest_bd_reset_const1_0.v:53]
+INFO: [Synth 8-3491] module 'memtest_bd_rst_clk_wiz_1_100M_0' declared at 'D:/FPGA_MEMTEST_60/MEMTEST_60_ArtyA7/MEMTEST_60_ArtyA7.runs/synth_1/.Xil/Vivado-27548-LOQ2023/realtime/memtest_bd_rst_clk_wiz_1_100M_0_stub.vhdl:6' bound to instance 'rst_clk_wiz_1_100M' of component 'memtest_bd_rst_clk_wiz_1_100M_0' [d:/FPGA_MEMTEST_60/MEMTEST_60_ArtyA7/MEMTEST_60_ArtyA7.gen/sources_1/bd/memtest_bd/synth/memtest_bd.vhd:1123]
+INFO: [Synth 8-638] synthesizing module 'memtest_bd_rst_clk_wiz_1_100M_0' [D:/FPGA_MEMTEST_60/MEMTEST_60_ArtyA7/MEMTEST_60_ArtyA7.runs/synth_1/.Xil/Vivado-27548-LOQ2023/realtime/memtest_bd_rst_clk_wiz_1_100M_0_stub.vhdl:28]
+INFO: [Synth 8-256] done synthesizing module 'memtest_bd' (0#1) [d:/FPGA_MEMTEST_60/MEMTEST_60_ArtyA7/MEMTEST_60_ArtyA7.gen/sources_1/bd/memtest_bd/synth/memtest_bd.vhd:544]
+INFO: [Synth 8-256] done synthesizing module 'memtest_bd_wrapper' (0#1) [D:/FPGA_MEMTEST_60/MEMTEST_60_ArtyA7/MEMTEST_60_ArtyA7.srcs/sources_1/imports/hdl/memtest_bd_wrapper.vhd:24]
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:21 ; elapsed = 00:00:23 . Memory (MB): peak = 1228.883 ; gain = 583.750
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:21 ; elapsed = 00:00:23 . Memory (MB): peak = 1228.883 ; gain = 583.750
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:21 ; elapsed = 00:00:23 . Memory (MB): peak = 1228.883 ; gain = 583.750
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.026 . Memory (MB): peak = 1228.883 ; gain = 0.000
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [d:/FPGA_MEMTEST_60/MEMTEST_60_ArtyA7/MEMTEST_60_ArtyA7.gen/sources_1/bd/memtest_bd/ip/memtest_bd_microblaze_0_0/memtest_bd_microblaze_0_0/memtest_bd_microblaze_0_0_in_context.xdc] for cell 'memtest_bd_i/microblaze_0'
+Finished Parsing XDC File [d:/FPGA_MEMTEST_60/MEMTEST_60_ArtyA7/MEMTEST_60_ArtyA7.gen/sources_1/bd/memtest_bd/ip/memtest_bd_microblaze_0_0/memtest_bd_microblaze_0_0/memtest_bd_microblaze_0_0_in_context.xdc] for cell 'memtest_bd_i/microblaze_0'
+Parsing XDC File [d:/FPGA_MEMTEST_60/MEMTEST_60_ArtyA7/MEMTEST_60_ArtyA7.gen/sources_1/bd/memtest_bd/ip/memtest_bd_dlmb_v10_0/memtest_bd_dlmb_v10_0/memtest_bd_dlmb_v10_0_in_context.xdc] for cell 'memtest_bd_i/microblaze_0_local_memory/dlmb_v10'
+Finished Parsing XDC File [d:/FPGA_MEMTEST_60/MEMTEST_60_ArtyA7/MEMTEST_60_ArtyA7.gen/sources_1/bd/memtest_bd/ip/memtest_bd_dlmb_v10_0/memtest_bd_dlmb_v10_0/memtest_bd_dlmb_v10_0_in_context.xdc] for cell 'memtest_bd_i/microblaze_0_local_memory/dlmb_v10'
+Parsing XDC File [d:/FPGA_MEMTEST_60/MEMTEST_60_ArtyA7/MEMTEST_60_ArtyA7.gen/sources_1/bd/memtest_bd/ip/memtest_bd_ilmb_v10_0/memtest_bd_ilmb_v10_0/memtest_bd_dlmb_v10_0_in_context.xdc] for cell 'memtest_bd_i/microblaze_0_local_memory/ilmb_v10'
+Finished Parsing XDC File [d:/FPGA_MEMTEST_60/MEMTEST_60_ArtyA7/MEMTEST_60_ArtyA7.gen/sources_1/bd/memtest_bd/ip/memtest_bd_ilmb_v10_0/memtest_bd_ilmb_v10_0/memtest_bd_dlmb_v10_0_in_context.xdc] for cell 'memtest_bd_i/microblaze_0_local_memory/ilmb_v10'
+Parsing XDC File [d:/FPGA_MEMTEST_60/MEMTEST_60_ArtyA7/MEMTEST_60_ArtyA7.gen/sources_1/bd/memtest_bd/ip/memtest_bd_dlmb_bram_if_cntlr_0/memtest_bd_dlmb_bram_if_cntlr_0/memtest_bd_dlmb_bram_if_cntlr_0_in_context.xdc] for cell 'memtest_bd_i/microblaze_0_local_memory/dlmb_bram_if_cntlr'
+Finished Parsing XDC File [d:/FPGA_MEMTEST_60/MEMTEST_60_ArtyA7/MEMTEST_60_ArtyA7.gen/sources_1/bd/memtest_bd/ip/memtest_bd_dlmb_bram_if_cntlr_0/memtest_bd_dlmb_bram_if_cntlr_0/memtest_bd_dlmb_bram_if_cntlr_0_in_context.xdc] for cell 'memtest_bd_i/microblaze_0_local_memory/dlmb_bram_if_cntlr'
+Parsing XDC File [d:/FPGA_MEMTEST_60/MEMTEST_60_ArtyA7/MEMTEST_60_ArtyA7.gen/sources_1/bd/memtest_bd/ip/memtest_bd_ilmb_bram_if_cntlr_0/memtest_bd_ilmb_bram_if_cntlr_0/memtest_bd_ilmb_bram_if_cntlr_0_in_context.xdc] for cell 'memtest_bd_i/microblaze_0_local_memory/ilmb_bram_if_cntlr'
+Finished Parsing XDC File [d:/FPGA_MEMTEST_60/MEMTEST_60_ArtyA7/MEMTEST_60_ArtyA7.gen/sources_1/bd/memtest_bd/ip/memtest_bd_ilmb_bram_if_cntlr_0/memtest_bd_ilmb_bram_if_cntlr_0/memtest_bd_ilmb_bram_if_cntlr_0_in_context.xdc] for cell 'memtest_bd_i/microblaze_0_local_memory/ilmb_bram_if_cntlr'
+Parsing XDC File [d:/FPGA_MEMTEST_60/MEMTEST_60_ArtyA7/MEMTEST_60_ArtyA7.gen/sources_1/bd/memtest_bd/ip/memtest_bd_lmb_bram_0/memtest_bd_lmb_bram_0/memtest_bd_lmb_bram_0_in_context.xdc] for cell 'memtest_bd_i/microblaze_0_local_memory/lmb_bram'
+Finished Parsing XDC File [d:/FPGA_MEMTEST_60/MEMTEST_60_ArtyA7/MEMTEST_60_ArtyA7.gen/sources_1/bd/memtest_bd/ip/memtest_bd_lmb_bram_0/memtest_bd_lmb_bram_0/memtest_bd_lmb_bram_0_in_context.xdc] for cell 'memtest_bd_i/microblaze_0_local_memory/lmb_bram'
+Parsing XDC File [d:/FPGA_MEMTEST_60/MEMTEST_60_ArtyA7/MEMTEST_60_ArtyA7.gen/sources_1/bd/memtest_bd/ip/memtest_bd_mdm_1_0/memtest_bd_mdm_1_0/memtest_bd_mdm_1_0_in_context.xdc] for cell 'memtest_bd_i/mdm_1'
+Finished Parsing XDC File [d:/FPGA_MEMTEST_60/MEMTEST_60_ArtyA7/MEMTEST_60_ArtyA7.gen/sources_1/bd/memtest_bd/ip/memtest_bd_mdm_1_0/memtest_bd_mdm_1_0/memtest_bd_mdm_1_0_in_context.xdc] for cell 'memtest_bd_i/mdm_1'
+Parsing XDC File [d:/FPGA_MEMTEST_60/MEMTEST_60_ArtyA7/MEMTEST_60_ArtyA7.gen/sources_1/bd/memtest_bd/ip/memtest_bd_clk_wiz_1_0/memtest_bd_clk_wiz_1_0/memtest_bd_clk_wiz_1_0_in_context.xdc] for cell 'memtest_bd_i/clk_wiz_1'
+Finished Parsing XDC File [d:/FPGA_MEMTEST_60/MEMTEST_60_ArtyA7/MEMTEST_60_ArtyA7.gen/sources_1/bd/memtest_bd/ip/memtest_bd_clk_wiz_1_0/memtest_bd_clk_wiz_1_0/memtest_bd_clk_wiz_1_0_in_context.xdc] for cell 'memtest_bd_i/clk_wiz_1'
+Parsing XDC File [d:/FPGA_MEMTEST_60/MEMTEST_60_ArtyA7/MEMTEST_60_ArtyA7.gen/sources_1/bd/memtest_bd/ip/memtest_bd_rst_clk_wiz_1_100M_0/memtest_bd_rst_clk_wiz_1_100M_0/memtest_bd_rst_clk_wiz_1_100M_0_in_context.xdc] for cell 'memtest_bd_i/rst_clk_wiz_1_100M'
+Finished Parsing XDC File [d:/FPGA_MEMTEST_60/MEMTEST_60_ArtyA7/MEMTEST_60_ArtyA7.gen/sources_1/bd/memtest_bd/ip/memtest_bd_rst_clk_wiz_1_100M_0/memtest_bd_rst_clk_wiz_1_100M_0/memtest_bd_rst_clk_wiz_1_100M_0_in_context.xdc] for cell 'memtest_bd_i/rst_clk_wiz_1_100M'
+Parsing XDC File [d:/FPGA_MEMTEST_60/MEMTEST_60_ArtyA7/MEMTEST_60_ArtyA7.gen/sources_1/bd/memtest_bd/ip/memtest_bd_axi_uartlite_0_0/memtest_bd_axi_uartlite_0_0/memtest_bd_axi_uartlite_0_0_in_context.xdc] for cell 'memtest_bd_i/axi_uartlite_0'
+Finished Parsing XDC File [d:/FPGA_MEMTEST_60/MEMTEST_60_ArtyA7/MEMTEST_60_ArtyA7.gen/sources_1/bd/memtest_bd/ip/memtest_bd_axi_uartlite_0_0/memtest_bd_axi_uartlite_0_0/memtest_bd_axi_uartlite_0_0_in_context.xdc] for cell 'memtest_bd_i/axi_uartlite_0'
+Parsing XDC File [d:/FPGA_MEMTEST_60/MEMTEST_60_ArtyA7/MEMTEST_60_ArtyA7.gen/sources_1/bd/memtest_bd/ip/memtest_bd_axi_smc_0/memtest_bd_axi_smc_0/memtest_bd_axi_smc_0_in_context.xdc] for cell 'memtest_bd_i/axi_smc'
+Finished Parsing XDC File [d:/FPGA_MEMTEST_60/MEMTEST_60_ArtyA7/MEMTEST_60_ArtyA7.gen/sources_1/bd/memtest_bd/ip/memtest_bd_axi_smc_0/memtest_bd_axi_smc_0/memtest_bd_axi_smc_0_in_context.xdc] for cell 'memtest_bd_i/axi_smc'
+Parsing XDC File [d:/FPGA_MEMTEST_60/MEMTEST_60_ArtyA7/MEMTEST_60_ArtyA7.gen/sources_1/bd/memtest_bd/ip/memtest_bd_memtest_bram_0_0/memtest_bd_memtest_bram_0_0/memtest_bd_memtest_bram_0_0_in_context.xdc] for cell 'memtest_bd_i/memtest_bram_0'
+Finished Parsing XDC File [d:/FPGA_MEMTEST_60/MEMTEST_60_ArtyA7/MEMTEST_60_ArtyA7.gen/sources_1/bd/memtest_bd/ip/memtest_bd_memtest_bram_0_0/memtest_bd_memtest_bram_0_0/memtest_bd_memtest_bram_0_0_in_context.xdc] for cell 'memtest_bd_i/memtest_bram_0'
+Parsing XDC File [d:/FPGA_MEMTEST_60/MEMTEST_60_ArtyA7/MEMTEST_60_ArtyA7.gen/sources_1/bd/memtest_bd/ip/memtest_bd_memtest_axi_slave_0_0/memtest_bd_memtest_axi_slave_0_0/memtest_bd_memtest_axi_slave_0_0_in_context.xdc] for cell 'memtest_bd_i/memtest_axi_slave_0'
+Finished Parsing XDC File [d:/FPGA_MEMTEST_60/MEMTEST_60_ArtyA7/MEMTEST_60_ArtyA7.gen/sources_1/bd/memtest_bd/ip/memtest_bd_memtest_axi_slave_0_0/memtest_bd_memtest_axi_slave_0_0/memtest_bd_memtest_axi_slave_0_0_in_context.xdc] for cell 'memtest_bd_i/memtest_axi_slave_0'
+Parsing XDC File [D:/FPGA_MEMTEST_60/constraints/arty_a7_clock.xdc]
+Finished Parsing XDC File [D:/FPGA_MEMTEST_60/constraints/arty_a7_clock.xdc]
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [D:/FPGA_MEMTEST_60/constraints/arty_a7_clock.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/memtest_bd_wrapper_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/memtest_bd_wrapper_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+Parsing XDC File [D:/FPGA_MEMTEST_60/MEMTEST_60_ArtyA7/MEMTEST_60_ArtyA7.runs/synth_1/dont_touch.xdc]
+Finished Parsing XDC File [D:/FPGA_MEMTEST_60/MEMTEST_60_ArtyA7/MEMTEST_60_ArtyA7.runs/synth_1/dont_touch.xdc]
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1228.883 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.016 . Memory (MB): peak = 1228.883 ; gain = 0.000
+WARNING: [Timing 38-316] Clock period '20.000' specified during out-of-context synthesis of instance 'memtest_bd_i/memtest_bram_0' at clock pin 'clka' is different from the actual clock period '10.000', this can lead to different synthesis results.
+WARNING: [Timing 38-316] Clock period '20.000' specified during out-of-context synthesis of instance 'memtest_bd_i/microblaze_0_local_memory/lmb_bram' at clock pin 'clka' is different from the actual clock period '10.000', this can lead to different synthesis results.
+INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
+INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:43 ; elapsed = 00:00:47 . Memory (MB): peak = 1228.883 ; gain = 583.750
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7a35ticsg324-1L
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:43 ; elapsed = 00:00:47 . Memory (MB): peak = 1228.883 ; gain = 583.750
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+Applied set_property IO_BUFFER_TYPE = NONE for sys_clock. (constraint file  d:/FPGA_MEMTEST_60/MEMTEST_60_ArtyA7/MEMTEST_60_ArtyA7.gen/sources_1/bd/memtest_bd/ip/memtest_bd_clk_wiz_1_0/memtest_bd_clk_wiz_1_0/memtest_bd_clk_wiz_1_0_in_context.xdc, line 3).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for sys_clock. (constraint file  d:/FPGA_MEMTEST_60/MEMTEST_60_ArtyA7/MEMTEST_60_ArtyA7.gen/sources_1/bd/memtest_bd/ip/memtest_bd_clk_wiz_1_0/memtest_bd_clk_wiz_1_0/memtest_bd_clk_wiz_1_0_in_context.xdc, line 4).
+Applied set_property KEEP_HIERARCHY = SOFT for memtest_bd_i. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for memtest_bd_i/microblaze_0. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for memtest_bd_i/microblaze_0_local_memory/dlmb_v10. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for memtest_bd_i/microblaze_0_local_memory/ilmb_v10. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for memtest_bd_i/microblaze_0_local_memory/dlmb_bram_if_cntlr. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for memtest_bd_i/microblaze_0_local_memory/ilmb_bram_if_cntlr. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for memtest_bd_i/microblaze_0_local_memory/lmb_bram. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for memtest_bd_i/mdm_1. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for memtest_bd_i/clk_wiz_1. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for memtest_bd_i/rst_clk_wiz_1_100M. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for memtest_bd_i/reset_const1. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for memtest_bd_i/axi_uartlite_0. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for memtest_bd_i/axi_smc. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for memtest_bd_i/memtest_bram_0. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for memtest_bd_i/memtest_axi_slave_0. (constraint file  auto generated constraint).
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:43 ; elapsed = 00:00:47 . Memory (MB): peak = 1228.883 ; gain = 583.750
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:43 ; elapsed = 00:00:47 . Memory (MB): peak = 1228.883 ; gain = 583.750
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 90 (col length:60)
+BRAMs: 100 (col length: RAMB18 60 RAMB36 30)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-7080] Parallel synthesis criteria is not met
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:48 ; elapsed = 00:00:52 . Memory (MB): peak = 1228.883 ; gain = 583.750
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:01:02 ; elapsed = 00:01:07 . Memory (MB): peak = 1385.176 ; gain = 740.043
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:01:02 ; elapsed = 00:01:07 . Memory (MB): peak = 1385.324 ; gain = 740.191
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:01:02 ; elapsed = 00:01:07 . Memory (MB): peak = 1395.926 ; gain = 750.793
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:01:10 ; elapsed = 00:01:14 . Memory (MB): peak = 1611.992 ; gain = 966.859
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:01:10 ; elapsed = 00:01:14 . Memory (MB): peak = 1611.992 ; gain = 966.859
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:01:10 ; elapsed = 00:01:14 . Memory (MB): peak = 1611.992 ; gain = 966.859
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:01:10 ; elapsed = 00:01:14 . Memory (MB): peak = 1611.992 ; gain = 966.859
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:01:10 ; elapsed = 00:01:14 . Memory (MB): peak = 1611.992 ; gain = 966.859
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:01:10 ; elapsed = 00:01:14 . Memory (MB): peak = 1611.992 ; gain = 966.859
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++------+---------------------------------+----------+
+|      |BlackBox name                    |Instances |
++------+---------------------------------+----------+
+|1     |memtest_bd_axi_smc_0             |         1|
+|2     |memtest_bd_axi_uartlite_0_0      |         1|
+|3     |memtest_bd_clk_wiz_1_0           |         1|
+|4     |memtest_bd_mdm_1_0               |         1|
+|5     |memtest_bd_memtest_axi_slave_0_0 |         1|
+|6     |memtest_bd_memtest_bram_0_0      |         1|
+|7     |memtest_bd_microblaze_0_0        |         1|
+|8     |memtest_bd_rst_clk_wiz_1_100M_0  |         1|
+|9     |memtest_bd_dlmb_bram_if_cntlr_0  |         1|
+|10    |memtest_bd_dlmb_v10_0            |         1|
+|11    |memtest_bd_ilmb_bram_if_cntlr_0  |         1|
+|12    |memtest_bd_ilmb_v10_0            |         1|
+|13    |memtest_bd_lmb_bram_0            |         1|
++------+---------------------------------+----------+
+
+Report Cell Usage: 
++------+--------------------------------------+------+
+|      |Cell                                  |Count |
++------+--------------------------------------+------+
+|1     |memtest_bd_axi_smc_0_bbox             |     1|
+|2     |memtest_bd_axi_uartlite_0_0_bbox      |     1|
+|3     |memtest_bd_clk_wiz_1_0_bbox           |     1|
+|4     |memtest_bd_dlmb_bram_if_cntlr_0_bbox  |     1|
+|5     |memtest_bd_dlmb_v10_0_bbox            |     1|
+|6     |memtest_bd_ilmb_bram_if_cntlr_0_bbox  |     1|
+|7     |memtest_bd_ilmb_v10_0_bbox            |     1|
+|8     |memtest_bd_lmb_bram_0_bbox            |     1|
+|9     |memtest_bd_mdm_1_0_bbox               |     1|
+|10    |memtest_bd_memtest_axi_slave_0_0_bbox |     1|
+|11    |memtest_bd_memtest_bram_0_0_bbox      |     1|
+|12    |memtest_bd_microblaze_0_0_bbox        |     1|
+|13    |memtest_bd_rst_clk_wiz_1_100M_0_bbox  |     1|
+|14    |IBUF                                  |     2|
+|15    |OBUF                                  |     1|
++------+--------------------------------------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:01:10 ; elapsed = 00:01:14 . Memory (MB): peak = 1611.992 ; gain = 966.859
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 1 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:45 ; elapsed = 00:01:10 . Memory (MB): peak = 1611.992 ; gain = 966.859
+Synthesis Optimization Complete : Time (s): cpu = 00:01:10 ; elapsed = 00:01:15 . Memory (MB): peak = 1611.992 ; gain = 966.859
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.024 . Memory (MB): peak = 1611.992 ; gain = 0.000
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1614.961 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Synth Design complete | Checksum: f453bc2d
+INFO: [Common 17-83] Releasing license: Synthesis
+61 Infos, 3 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:01:19 ; elapsed = 00:01:34 . Memory (MB): peak = 1614.961 ; gain = 1159.750
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.002 . Memory (MB): peak = 1614.961 ; gain = 0.000
+INFO: [Common 17-1381] The checkpoint 'D:/FPGA_MEMTEST_60/MEMTEST_60_ArtyA7/MEMTEST_60_ArtyA7.runs/synth_1/memtest_bd_wrapper.dcp' has been generated.
+INFO: [Vivado 12-24828] Executing command : report_utilization -file memtest_bd_wrapper_utilization_synth.rpt -pb memtest_bd_wrapper_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Mon Dec 14 16:04:59 2026...

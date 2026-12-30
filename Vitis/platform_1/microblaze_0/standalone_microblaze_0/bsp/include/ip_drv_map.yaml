@@ -1,0 +1,6 @@
+axi_uartlite_0:
+- axi_uartlite
+- uartlite
+memtest_axi_slave_0:
+- memtest_axi_slave
+- None

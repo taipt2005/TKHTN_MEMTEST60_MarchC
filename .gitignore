@@ -1,0 +1,28 @@
+# Vivado temporary files
+.Xil/
+**/.Xil/
+**/.cache/
+**/.gen/
+**/.runs/
+**/.sim/
+**/.hw/
+**/ip_user_files/
+
+# Temporary logs
+*.jou
+*.str
+*.wdb
+
+# Vitis temporary build files
+**/.metadata/
+**/build/
+**/Debug/
+**/Release/
+
+# Backups
+backup_before_fault/
+*.bak
+
+# Windows
+Thumbs.db
+Desktop.ini

@@ -1,0 +1,4 @@
+INFO: [VRFC 10-163] Analyzing VHDL file "D:/FPGA_MEMTEST_60/ip_repo/memtest_ip_1_0/hdl/memtest_march_c.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'memtest_march_c'
+INFO: [VRFC 10-163] Analyzing VHDL file "D:/FPGA_MEMTEST_60/simulation/tb_memtest_march_c.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'tb_memtest_march_c'

@@ -1,0 +1,32 @@
+Time resolution is 1 ps
+Note: TEST 1 START - NORMAL BRAM
+Time: 85 ns  Iteration: 0  Process: /tb_memtest_march_c/line__130  File: D:/FPGA_MEMTEST_60/simulation/tb_memtest_march_c.vhd
+Note: TEST 1 START - NORMAL BRAM
+Time: 85 ns  Iteration: 0  Process: /tb_memtest_march_c/line__130  File: D:/FPGA_MEMTEST_60/simulation/tb_memtest_march_c.vhd
+Note: TEST 1 PASS - ZERO ERRORS
+Time: 9696 ns  Iteration: 0  Process: /tb_memtest_march_c/line__130  File: D:/FPGA_MEMTEST_60/simulation/tb_memtest_march_c.vhd
+Note: TEST 2 START - INJECT FAULT
+Time: 9705 ns  Iteration: 0  Process: /tb_memtest_march_c/line__130  File: D:/FPGA_MEMTEST_60/simulation/tb_memtest_march_c.vhd
+Note: FAULT INJECTED AT ADDRESS 0x40
+Time: 12765 ns  Iteration: 0  Process: /tb_memtest_march_c/line__73  File: D:/FPGA_MEMTEST_60/simulation/tb_memtest_march_c.vhd
+Note: TEST 2 PASS - FAULT DETECTED
+Time: 19316 ns  Iteration: 0  Process: /tb_memtest_march_c/line__130  File: D:/FPGA_MEMTEST_60/simulation/tb_memtest_march_c.vhd
+Note: SIMULATION PASS: NORMAL AND FAULT TEST
+Time: 19316 ns  Iteration: 0  Process: /tb_memtest_march_c/line__130  File: D:/FPGA_MEMTEST_60/simulation/tb_memtest_march_c.vhd
+$stop called at time : 19416 ns : File "D:/FPGA_MEMTEST_60/simulation/tb_memtest_march_c.vhd" Line 232
+Note: TEST 1 START - NORMAL BRAM
+Time: 85 ns  Iteration: 0  Process: /tb_memtest_march_c/line__130  File: D:/FPGA_MEMTEST_60/simulation/tb_memtest_march_c.vhd
+Note: TEST 1 PASS - ZERO ERRORS
+Time: 9696 ns  Iteration: 0  Process: /tb_memtest_march_c/line__130  File: D:/FPGA_MEMTEST_60/simulation/tb_memtest_march_c.vhd
+Note: TEST 1 START - NORMAL BRAM
+Time: 85 ns  Iteration: 0  Process: /tb_memtest_march_c/line__130  File: D:/FPGA_MEMTEST_60/simulation/tb_memtest_march_c.vhd
+Note: TEST 1 PASS - ZERO ERRORS
+Time: 9696 ns  Iteration: 0  Process: /tb_memtest_march_c/line__130  File: D:/FPGA_MEMTEST_60/simulation/tb_memtest_march_c.vhd
+Note: TEST 2 START - INJECT FAULT
+Time: 9705 ns  Iteration: 0  Process: /tb_memtest_march_c/line__130  File: D:/FPGA_MEMTEST_60/simulation/tb_memtest_march_c.vhd
+Note: FAULT INJECTED AT ADDRESS 0x40
+Time: 12765 ns  Iteration: 0  Process: /tb_memtest_march_c/line__73  File: D:/FPGA_MEMTEST_60/simulation/tb_memtest_march_c.vhd
+Note: TEST 2 PASS - FAULT DETECTED
+Time: 19316 ns  Iteration: 0  Process: /tb_memtest_march_c/line__130  File: D:/FPGA_MEMTEST_60/simulation/tb_memtest_march_c.vhd
+Note: SIMULATION PASS: NORMAL AND FAULT TEST
+Time: 19316 ns  Iteration: 0  Process: /tb_memtest_march_c/line__130  File: D:/FPGA_MEMTEST_60/simulation/tb_memtest_march_c.vhd

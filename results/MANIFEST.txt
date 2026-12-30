@@ -1,0 +1,17 @@
+sha256    size_bytes    relative_path
+7787eff72542f6a6b83aa81eac857b436aacaf1617440f6058eab9677c50d527       50822  00_so_do/01_so_do_kien_truc.png
+839dd391874fab22b5a9303bf5b44660e72cfe32c0aeb40ee0b8d740eab22afe       26595  00_so_do/02_sau_pha_march_c.png
+42eecb3366cdc3bb8a78536d887faa66c4ac7395211a49df9a7b69d98c0c438d      178007  01_vivado/01_block_design.png
+d054ffddc0c2871283a10873617e9a8861111587e0c8288f375f8536aaca1bca      152906  01_vivado/02_custom_ip_package.png
+da04e193c3d36915575d64795825f7f7ccf5bfee44cb59691be776cf7735a220      206838  01_vivado/03_bitstream_complete.png
+604dd12b5ddf9083f0b1c3c069f27cbe32817af06c88a3cedd84c28c53db3d67      131971  02_simulation/01_bram_normal_pass.png
+27367a3688d55dbae0b8ab5d5f4d520c6c91ee4efbe47e5f56d72a761fc9e40d      131964  02_simulation/02_fault_detected_0x40.png
+4e152fbe377a71f00ee48cd99723461170b7544183d83ca19873380f48953465      663339  03_vitis_uart/01_uart_normal_pass.png
+451cdc680ea91b7043b04370e3ac069e8f7e197d58ca4b833d01a70982844334      233319  03_vitis_uart/02_uart_fault_0x40.jpg
+ebcc173032dfc296a42ec0fd53bd5847d7ff6d8f9617390bac0db8c98001bb5d      655455  03_vitis_uart/03_uart_summary_5_5.png
+86aafb68fe94c216ba2460a18355bce236b030af2185bd21d4011c5459421d64      485409  04_reports/01_utilization.png
+6fdf876cafc89694e4883556886cd1776013efc73024968f4c48ac8c4ca66d75      522286  04_reports/02_timing_summary.png
+91fd2aafa773b32e1ce633a309a82372d944512b5da9c4948c413b0b6be6b3f9      590099  04_reports/03_power_estimate.png
+dd359508d0b321ef247d39017452dcba2206a89f26fb51d6a0c2b89a35b94f1e      237949  05_board/01_arty_a7_35t_reference.jpg
+5a86ea8bef41aced7275371a182d89457ae2da2b45785067f0b00159e1f72719      420472  05_board/02_arty_running_normal.jpg
+031677733a8f9fe8e4bc6a02fd60e5cb8113eabcb7794e97c56dea95170ea933      263918  05_board/03_arty_running_fault.webp

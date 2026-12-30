@@ -1,0 +1,4 @@
+create libxil.a
+addlib D:/FPGA_MEMTEST_60/Vitis/platform_1/microblaze_0/standalone_microblaze_0/bsp/libsrc/build_configs/gen_bsp/libsrc/uartlite/src/libuartlite.a
+save
+end

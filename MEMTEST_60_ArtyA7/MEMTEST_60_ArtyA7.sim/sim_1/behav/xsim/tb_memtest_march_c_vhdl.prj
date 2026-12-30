@@ -1,0 +1,9 @@
+# compile vhdl design source files
+vhdl xil_defaultlib  \
+"../../../../../ip_repo/memtest_ip_1_0/hdl/memtest_march_c.vhd" \
+
+vhdl2008 xil_defaultlib  \
+"../../../../../simulation/tb_memtest_march_c.vhd" \
+
+# Do not sort compile order
+nosort
