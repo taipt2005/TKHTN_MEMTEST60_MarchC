@@ -1,6 +1,6 @@
 # Bộ kiểm tra bộ nhớ BRAM nội (March C-) tự chạy, báo địa chỉ lỗi
 
-**Báo cáo học phần Thiết kế hệ thống nhúng:** [Xem báo cáo PDF](Bao_cao_MEMTEST60_.pdf)
+**Báo cáo học phần Thiết kế hệ thống nhúng:** [Xem báo cáo PDF](https://cdn.jsdelivr.net/gh/taipt2005/TKHTN_MEMTEST60_MarchC@main/Bao_cao_MEMTEST60_.pdf)
 
 Đề tài thiết kế bộ kiểm tra bộ nhớ BRAM tự động bằng thuật toán March C- trên kit Digilent Arty A7-35T. Hệ thống sử dụng Custom IP viết bằng VHDL, kết nối với MicroBlaze qua AXI4-Lite. Kết quả kiểm tra và địa chỉ lỗi được truyền về máy tính thông qua UARTLite.
 
@@ -142,7 +142,7 @@ FPGA_MEMTEST_60/
 - [AXI Slave](ip_repo/memtest_ip_1_0/hdl/memtest_axi_slave.vhd)
 - [Chương trình Vitis](Vitis/FUll_DEMO/src/main.c)
 - [Testbench](simulation/tb_memtest_march_c.vhd)
-- [Báo cáo PDF](Bao_cao_MEMTEST60_.pdf)
+- [Báo cáo PDF](https://cdn.jsdelivr.net/gh/taipt2005/TKHTN_MEMTEST60_MarchC@main/Bao_cao_MEMTEST60_.pdf)
 
 ## Kết luận
 
